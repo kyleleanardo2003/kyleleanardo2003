@@ -12,6 +12,25 @@ I'm currently working on my Bachelors in Computer Science<br>I'm looking for hel
 ![](https://nirzak-streak-stats.vercel.app/?user=kyleleanardo2003&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=kyleleanardo2003&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
+## 🤖 Automation Portfolio (n8n)
+
+A public portfolio of workflow automations I build in **n8n** (webhooks, APIs, data pipelines, alerts, and AI steps).
+
+### ⭐ Featured Workflows
+- **AI Lead Qualification → CRM + Slack**
+  - Captures leads via webhook, scores them using AI, routes to the right pipeline, and alerts a channel.
+  - Repo: `https://github.com/kyleleanardo2003/n8n-ai-lead-qualification`
+
+- **Workout Log Sync → Google Sheets + Notion**
+  - Logs training data automatically and keeps Sheets + Notion in sync for tracking progress.
+  - Repo: `https://github.com/kyleleanardo2003/n8n-workout-log-sync`
+
+- **Invoice Intake → Drive + Spreadsheet + Notification**
+  - Watches email/Drive for invoices, extracts key fields, stores them, and sends a summary alert.
+  - Repo: `https://github.com/kyleleanardo2003/n8n-invoice-intake`
+
+> Each repo includes a `workflow.json` export, setup steps, and screenshots/diagram.
+
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
@@ -21,5 +40,5 @@ I'm currently working on my Bachelors in Computer Science<br>I'm looking for hel
   ## 💰 You can help me by Donating
   [![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/@klopez1235) 
 
-  
+
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->

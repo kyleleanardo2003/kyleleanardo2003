@@ -1,6 +1,6 @@
 # Hi, I'm Kyle Lopez
 
-Computer science student at **Sacramento State** (B.S. expected December 2028) and **junior controls engineer intern** at L&H Airco. I build backend apps in Java and Python, automate repetitive work, and I'm working toward IT support and cybersecurity.
+Computer science student at **Sacramento State** (B.S. expected May 2028) and **junior controls engineer intern** at L&H Airco. I build backend apps in Java and Python, automate repetitive work, and I'm working toward IT support and cybersecurity.
 
 - **At my internship:** a proof-of-concept telemetry pipeline (Belimo energy valve → Ignition Edge in Docker on a Distech Eclypse controller → PostgreSQL), and PowerShell/AutoLISP tools that automate AutoCAD drawing updates
 - **Building now:** a home Linux server (Ubuntu Server) for self-hosted services and a security lab
@@ -12,7 +12,7 @@ Computer science student at **Sacramento State** (B.S. expected December 2028) a
 |---|---|---|
 | [StrengthProgram](https://github.com/kyleleanardo2003/StrengthProgram) | Strongman competition management: competitions, athletes, events, results and public records | Java, Spring Boot, Thymeleaf |
 | [WSL](https://github.com/kyleleanardo2003/WSL) | Lifting leaderboard: lift submissions with photo or video proof, admin review, DOTS rankings | Java, Spring Boot |
-| [Car-Project](https://github.com/kyleleanardo2003/Car-Project) | Command-line vehicle inventory system with logins, role-based access, search and backups | Python, SQLite, Bash, Perl |
+| [Car-Project](https://github.com/kyleleanardo2003/Car-Project) | Command-line vehicle inventory system with login, sorting and scripted backups | Python, SQLite, Bash, Perl |
 
 ## Tech
 
